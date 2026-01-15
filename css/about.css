@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    /* background: #fef7ec; */
+    color: #222;
+}
+.about-main {
+    text-align: left;
+    /* margin-top: 8rem; */
+    margin:0;
+    padding:0;
+    color: #22543d;
+}
+
+.about-banner img {
+    width: 100vw;            
+    height: 600px;           
+    object-fit: cover;  
+}
+
+.about-header {
+    text-align: left;
+    color: #22543d;
+    /* font-size: 1.4rem; */
+    padding-left: 2rem;
+    margin-bottom: 1.2rem;
+}   
+
+.about-content {
+    text-align: left;
+    padding-left: 2rem;
+    padding-right: 20rem;
+    font-size:1.1rem;
+}

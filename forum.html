@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustainable Living</title>
+
+    <meta name="description" content="Join our vibrant community forum to connect, share ideas, and grow together. Discuss sustainable living topics and inspire change through collective knowledge.">
+    <meta name="keywords" content="sustainable community, eco forum, green living discussion, environmental forum, share eco tips, climate change conversations, sustainability network">
+    <meta name="author" content="Sustainable Living Team">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/forum.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/Website_Logo.png" alt="Sustainable Living Website Logo">
+            </a>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="tips.html">Sustainable Tips</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="#" class="active">Community Forum</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="community-main">
+        <div class="community-banner">
+            <img src="images/community.png" alt="Sustainability Community">
+        </div>
+        <h1>Community Forum</h1>
+        <p class="community-description">Welcome to our community forum! This is a space for you to share your thoughts, ask questions, and connect with others who are passionate about sustainable living.</p>
+        
+        <div class="community-forum">
+            <h2>Start a Conversation</h2>
+            <div class="forum-form-container">
+                <form id="forumForm" class="forum-form" onsubmit="return validateForm()">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name">
+          
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email">
+          
+                    <div class="gender-section">
+                        <label>Gender:</label>
+                        <input type="radio" id="male" name="gender" value="male">
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                    </div>
+          
+                    <label for="topic">Topic:</label>
+                    <input type="text" id="topic" name="topic" placeholder="Discussion Topic">
+          
+                    <label for="description">Description:</label>
+                    <textarea id="description" name="description" rows="5" placeholder="Write your message..."></textarea>
+          
+                    <button type="submit">Post to Forum</button>
+                </form>
+                <div id="thankYouMessage" style="display: none; color: #2e7d32; margin-top: 1rem; font-weight: bold;"></div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Sustainable Living. All rights reserved.</p>
+    </footer>
+
+    <script src="js/forum-validation.js" defer></script>
+</body>
+</html>

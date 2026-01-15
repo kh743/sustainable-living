@@ -1,0 +1,62 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.contact-main {
+    padding:65px ;
+    margin-bottom:4rem;
+    font-size: 1.1rem;
+}
+
+.contact-banner {
+    text-align: center;
+    margin-top:10rem;
+    margin-bottom: 2rem;
+}
+
+
+.contact-banner p {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-card {
+    background: #ffffff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 100%;
+    text-align: center;
+}
+
+.contact-card i {
+    font-size: 2rem;
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.contact-card a {
+    color: #1b5e20;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
